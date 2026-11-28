@@ -279,7 +279,7 @@ section,footer{height: 100vh}
 /* End events section */
 
 /* Start footer section */
-#Contact{background-color: var(--secondary-color); padding-top: 30px}
+#Contact{background-color: var(--secondary-color); padding-top: 30px; height: max-content}
 #Contact article:nth-child(1){
     height: 15%;
     width: 100%;
